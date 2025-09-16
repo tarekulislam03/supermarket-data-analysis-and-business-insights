@@ -16,11 +16,11 @@ The goal was to extract actionable insights that can help supermarket management
 
 
 
-#### **Key Insights**
+## **Key Insights**
 
 
 
-###### **Overall KPIs**
+### **Overall KPIs**
 
 
 
@@ -32,7 +32,7 @@ Transactions per Branch: Alex (340), Cairo (332), Giza (328)
 
 
 
-###### **Branch Insights**
+### **Branch Insights**
 
 
 
@@ -42,7 +42,7 @@ Customer satisfaction (avg. ratings): Giza (7.07) > Alex (7.02) > Cairo (6.81)
 
 
 
-###### **Customer Insights**
+### **Customer Insights**
 
 
 
@@ -52,7 +52,7 @@ Females spend more per bill (340.93 $) than Males (299.06 $)
 
 
 
-###### **Product Line Insights**
+### **Product Line Insights**
 
 
 
@@ -62,7 +62,7 @@ Electronic Accessories sold the most units (971), followed by Food \& Beverages 
 
 
 
-###### **Payment Insights**
+### **Payment Insights**
 
 
 
@@ -72,7 +72,7 @@ Average bill sizes are similar: Cash (326.18 $), Credit Card (324.01 $), E-walle
 
 
 
-###### **Time Analysis**
+### **Time Analysis**
 
 
 
@@ -86,7 +86,7 @@ Peak Hours: 10 AM – 1 PM, and 7 PM – 8 PM
 
 
 
-#### **Recommendations**
+## **Recommendations**
 
 
 
@@ -94,7 +94,7 @@ Based on the findings, here are suggested business actions:
 
 
 
-###### **Branch Strategy**
+### **Branch Strategy**
 
 
 
@@ -104,7 +104,7 @@ Address Cairo’s lower customer satisfaction by investigating service or produc
 
 
 
-###### **Customer Engagement**
+### **Customer Engagement**
 
 
 
@@ -114,7 +114,7 @@ Create targeted campaigns for female customers, who spend more on average.
 
 
 
-###### **Product Line Optimization**
+### **Product Line Optimization**
 
 
 
@@ -124,7 +124,7 @@ Ensure strong inventory management for Electronic Accessories (highest units sol
 
 
 
-###### **Payment \& Promotions**
+### **Payment \& Promotions**
 
 
 
@@ -132,7 +132,7 @@ Leverage E-wallet partnerships with cashback offers to boost digital payments.
 
 
 
-###### **Time-Based Strategy**
+### **Time-Based Strategy**
 
 
 
